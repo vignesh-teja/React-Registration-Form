@@ -1,0 +1,129 @@
+/* Write your CSS code here */
+.bg-container {
+  background-color: #ffffff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: bold;
+  color: #ea580c;
+  margin-top: auto;
+  margin-bottom: 0px;
+}
+
+.form-container {
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  border-radius: 10px;
+  width: 500px;
+  height: 350px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+label {
+  font-family: Roboto;
+  font-size: 17px;
+  color: #475569;
+  font-weight: bold;
+  padding-bottom: 10px;
+  padding-left: 20%;
+}
+
+.ip {
+  height: 35px;
+  width: 300px;
+  font-size: 18px;
+  color: #9aa5b1;
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding-left: 15px;
+  border: 1px solid #475569;
+  margin-bottom: 10px;
+  outline: none;
+  margin-left: 20%;
+}
+
+.error-msg {
+  font-family: Roboto;
+  font-size: 18px;
+  color: #ff0b37;
+  margin-left: 20%;
+  margin-top: 0px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.submit-btn {
+  height: 40px;
+  width: 130px;
+  color: #ffffff;
+  background-color: #ea580c;
+  border: 0px;
+  border-radius: 5px;
+  align-self: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.resubmit-form-container {
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  border-radius: 10px;
+  width: 500px;
+  height: 350px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.success-img {
+  height: 50px;
+  width: 50px;
+}
+
+.desc {
+  font-family: Roboto;
+  font-size: 18px;
+  color: #475569;
+}
+
+.btn {
+  width: 200px;
+}
+
+.error-ip {
+  background-color: #fef2f4;
+  border: 1px solid #ff0b37;
+}
+
+@media (min-width:320px) and (max-width: 425px) {
+  .form-container{
+    width: 310px;
+  }
+  .ip{
+    width: 200px;
+  }
+  .resubmit-form-container {
+    width: 310px;
+  }
+  .title{
+    font-size: 27px;
+  }
+  label{
+    font-size: 14;
+  }
+  .ip{
+    font-size: 16px;
+  }
+}
